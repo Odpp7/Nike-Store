@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+.div-promo{
+  width: 100%;
+}
+
+.zapato{
+  width: 200px;
+  height: 100px;
+}
+
+.div-container{
+  flex-direction: column;
+  height: 100%;
+}
+
+.div-main{
+  overflow-y: hidden;
+}
